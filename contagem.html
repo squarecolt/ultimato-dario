@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ULTIMATO DO DARIO</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+      radial-gradient(circle at center, #35100e 0%, #130707 45%, #050505 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    background: rgba(12, 12, 12, 0.96);
+    border: 2px solid #a3231b;
+    box-shadow: 0 0 40px #8b1717;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.warning {
+    color: #ff3025;
+    font-size: 14px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: #e6392e;
+    text-shadow: 0 0 20px red;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #aaa;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.dario {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #ccc;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.time-box {
+    background: linear-gradient(145deg, #310d0d, #120505);
+    border: 1px solid #b52b22;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 115px;
+    box-shadow: 0 0 15px #6b1010;
+}
+
+.time-box span {
+    display: block;
+    font-size: clamp(35px, 7vw, 55px);
+    font-weight: bold;
+    color: #ff382d;
+}
+
+.time-box small {
+    color: #aaa;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: #ff4438;
+    margin: 35px 0 20px;
+}
+
+.rules {
+    text-align: left;
+    background: #1b1b1b;
+    border-left: 4px solid #e43b2e;
+    padding: 22px;
+    border-radius: 5px;
+    line-height: 2;
+}
+
+.rules strong {
+    color: #ff574b;
+}
+
+.or {
+    text-align: center;
+    color: #ffad45;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.final-warning {
+    margin-top: 30px;
+    padding: 20px;
+    background: #430c0c;
+    border: 1px solid red;
+    color: #ffb0aa;
+    font-weight: bold;
+    line-height: 1.6;
+    border-radius: 8px;
+}
+
+.expired {
+    display: none;
+    margin-top: 25px;
+    color: #ff2929;
+    font-size: 25px;
+    font-weight: bold;
+    animation: blink 1s infinite;
+}
+
+footer {
+    color: #555;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+@keyframes blink {
+    50% { opacity: 0.3; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="warning">⚠ COMUNICADO OFICIAL ⚠</div>
+
+    <h1>ULTIMATO</h1>
+
+    <div class="subtitle">
+        CONSELHO SUPREMO DO GRUPO DE DOTA 2
+    </div>
+
+    <div class="dario">PROCESSADO: DARIO</div>
+
+    <p class="description">
+        Após inúmeras oportunidades e promessas não cumpridas,
+        fica estabelecido o prazo DEFINITIVO para regularização
+        da situação competitiva do indivíduo.
+    </p>
+
+    <h2>⏳ TEMPO RESTANTE</h2>
+
+    <div class="timer">
+        <div class="time-box">
+            <span id="hours">00</span>
+            <small>HORAS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <small>MINUTOS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <small>SEGUNDOS</small>
+        </div>
+    </div>
+
+    <h2>CONDIÇÕES PARA PERMANECER NO GRUPO</h2>
+
+    <div class="rules">
+        <p>
+            <strong>OPÇÃO 01:</strong><br>
+            Jogar 10 partidas RANKED na conta PRINCIPAL,
+            obrigatoriamente no servidor PT.
+        </p>
+
+        <div class="or">OU</div>
+
+        <p>
+            <strong>OPÇÃO 02:</strong><br>
+            Completar a calibração das 100 HORAS
+            na conta SECUNDÁRIA.
+        </p>
+    </div>
+
+    <div class="final-warning">
+        ATENÇÃO, DARIO!<br><br>
+        O prazo final é 01 DE JANEIRO DE 2027,
+        ÀS 00:00.<br><br>
+        Caso nenhuma das condições seja cumprida,
+        sua permanência no grupo será considerada
+        ENCERRADA.
+    </div>
+
+    <div class="expired" id="expired">
+        ☠ PRAZO ENCERRADO! ☠<br>
+        DARIO FOI EXPULSO DO GRUPO!
+    </div>
+
+    <footer>
+        Documento elaborado pelo Conselho Supremo dos Players.<br>
+        Dota 2 • Justiça • Disciplina • MMR
+    </footer>
+
+</div>
+
+<script>
+const deadline = new Date("2027-01-01T00:00:00-03:00").getTime();
+
+function updateTimer() {
+    const now = Date.now();
+    const difference = deadline - now;
+
+    if (difference <= 0) {
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+
+        document.getElementById("expired").style.display = "block";
+        return;
+    }
+
+    const totalSeconds = Math.floor(difference / 1000);
+
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+</script>
+
+</body>
+</html>
